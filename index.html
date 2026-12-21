@@ -3,139 +3,111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Santosh - Portfolio</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
-            color: #333;
-        }
-        header {
-            background-color: #222;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-        nav {
-            background-color: #444;
-            text-align: center;
-            padding: 10px;
-        }
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 15px;
-            font-weight: bold;
-        }
-        section {
-            background-color: white;
-            width: 80%;
-            margin: 20px auto;
-            padding: 20px;
-            border-radius: 5px;
-        }
-        h2 {
-            color: #222;
-            border-bottom: 2px solid #007bff;
-            padding-bottom: 5px;
-        }
-        .projects {
-            display: flex;
-            gap: 15px;
-        }
-        .card {
-            border: 1px solid #ccc;
-            padding: 15px;
-            border-radius: 5px;
-            width: 33%;
-            background-color: #fafafa;
-        }
-        .card h3 {
-            margin-top: 0;
-        }
-        input, textarea {
-            width: 100%;
-            padding: 8px;
-            margin-top: 5px;
-            margin-bottom: 12px;
-            border: 1px solid #ccc;
-            box-sizing: border-box;
-        }
-        button {
-            background-color: #007bff;
-            color: white;
-            border: none;
-            padding: 10px 18px;
-            cursor: pointer;
-        }
-        footer {
-            background-color: #222;
-            color: white;
-            text-align: center;
-            padding: 12px;
-            margin-top: 20px;
-        }
-    </style>
+    <meta name="description" content="Santosh's portfolio - B.Tech Artificial Intelligence and Data Science student.">
+    <title>Santosh | AI & Data Science Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Santosh</h1>
-        <p>B.Tech Artificial Intelligence &amp; Data Science Student</p>
-    </header>
-    <nav>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </nav>
-    <section id="about" class="about-box">
-        <h2>About Me</h2>
-        <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Decorative section spacer" width="1" height="1">
-        <p>Hi, I am Santosh, a third-year B.Tech AI and Data Science student. I enjoy building Python applications, machine learning models, and simple web pages.</p>
-    </section>
-    <section id="skills">
-        <h2>Skills</h2>
-        <ul>
-            <li>HTML5 &amp; CSS3</li>
-            <li>Python</li>
-            <li>Streamlit</li>
-            <li>Machine Learning</li>
-            <li>Data Science</li>
-            <li>Git &amp; GitHub</li>
-        </ul>
-    </section>
-    <section id="projects">
-        <h2>Projects</h2>
-        <div class="projects">
-            <article class="card">
-                <h3>Real-Time AI Chatbot</h3>
-                <p>A conversational chatbot built with Python and Streamlit that fetches real-time data to answer user queries.</p>
-            </article>
-            <article class="card">
-                <h3>RetailPulse AI</h3>
-                <p>A data visualization and demand forecasting project built using Python to analyze retail sales trends.</p>
-            </article>
-            <article class="card">
-                <h3>GeoGuard AI</h3>
-                <p>An early-warning risk prediction model combining Random Forest algorithms with basic GIS mapping.</p>
-            </article>
+    <header class="site-header">
+        <div class="container hero">
+            <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+            <h1>Santosh <span class="accent">Babu</span></h1>
+            <p class="hero-subtitle">B.Tech Artificial Intelligence &amp; Data Science Student</p>
+            <a class="button button-primary" href="#projects">Explore My Work</a>
         </div>
-    </section>
-    <section id="contact">
-        <h2>Contact Me</h2>
-        <form action="#" method="post">
-            <label for="name">Name:</label>
-            <input type="text" id="name" name="name" required>
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" required>
-            <label for="message">Message:</label>
-            <textarea id="message" name="message" rows="3" required></textarea>
-            <button type="submit">Submit</button>
-        </form>
-    </section>
-    <footer>
+    </header>
+
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="container nav-inner">
+            <a class="brand" href="#">Santosh<span class="accent">.</span></a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section id="about" class="section about-section">
+            <div class="section-heading">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About Me</h2>
+            </div>
+            <p class="about-text">Hi, I am Santosh, a third-year B.Tech AI and Data Science student. I enjoy building Python applications, machine learning models, and simple web pages.</p>
+        </section>
+
+        <section id="skills" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I WORK WITH</p>
+                <h2>My Skills</h2>
+            </div>
+            <ul class="skill-list">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Python</li>
+                <li>Streamlit</li>
+                <li>Machine Learning</li>
+                <li>Data Science</li>
+                <li>Git &amp; GitHub</li>
+            </ul>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">SOME THINGS I'VE WORKED ON</p>
+                <h2>My Projects</h2>
+            </div>
+            <div class="projects">
+                <article class="card">
+                    <span class="card-number">01</span>
+                    <h3>Real-Time AI Chatbot</h3>
+                    <p>A conversational chatbot built with Python and Streamlit that fetches real-time data to answer user queries.</p>
+                    <span class="project-tag">Python · Streamlit</span>
+                </article>
+                <article class="card">
+                    <span class="card-number">02</span>
+                    <h3>RetailPulse AI</h3>
+                    <p>A data visualization and demand forecasting project built using Python to analyze retail sales trends.</p>
+                    <span class="project-tag">Python · Data Science</span>
+                </article>
+                <article class="card">
+                    <span class="card-number">03</span>
+                    <h3>GeoGuard AI</h3>
+                    <p>An early-warning risk prediction model combining Random Forest algorithms with basic GIS mapping.</p>
+                    <span class="project-tag">Machine Learning · GIS</span>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+            <div class="section-heading">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Contact Me</h2>
+            </div>
+            <form class="contact-form" action="#" method="post">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Write your message" required></textarea>
+                </div>
+                <button class="button button-primary" type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
         <p>&copy; 2026 Santosh. All rights reserved.</p>
     </footer>
 </body>

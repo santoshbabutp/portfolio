@@ -1,0 +1,363 @@
+/* ------------------------------
+   Santosh's Portfolio - Week 2
+   Responsive styling with CSS
+--------------------------------- */
+
+/* 1. Global styles and colour scheme */
+:root {
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --accent: #38bdf8;
+    --heading: #172033;
+    --text: #526078;
+    --background: #f5f8ff;
+    --surface: #ffffff;
+    --border: #e3eaf5;
+    --shadow: 0 12px 35px rgba(25, 55, 100, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+.container {
+    width: min(1100px, 90%);
+    margin: 0 auto;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* 2. Header / hero section */
+.site-header {
+    padding: 76px 0 82px;
+    color: #ffffff;
+    text-align: center;
+    background: linear-gradient(135deg, #142b59 0%, #2563eb 60%, #38bdf8 100%);
+}
+
+.eyebrow {
+    color: var(--primary);
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero .eyebrow {
+    color: #dbeafe;
+}
+
+.hero h1 {
+    margin: 10px 0 8px;
+    font-size: clamp(2.5rem, 7vw, 4.4rem);
+    line-height: 1.15;
+    font-weight: 800;
+}
+
+.accent {
+    color: var(--accent);
+}
+
+.hero-subtitle {
+    margin-bottom: 28px;
+    color: #e5edff;
+    font-size: clamp(1rem, 2.5vw, 1.2rem);
+}
+
+/* 3. Buttons and hover effects */
+.button {
+    display: inline-block;
+    border: 0;
+    border-radius: 9px;
+    padding: 12px 23px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.button-primary {
+    color: #ffffff;
+    background: var(--primary);
+    box-shadow: 0 7px 18px rgba(37, 99, 235, 0.22);
+}
+
+.hero .button-primary {
+    color: var(--primary-dark);
+    background: #ffffff;
+}
+
+.button:hover {
+    transform: translateY(-3px);
+    background: var(--primary-dark);
+    color: #ffffff;
+    box-shadow: 0 10px 22px rgba(37, 99, 235, 0.25);
+}
+
+/* 4. Navigation bar */
+.site-nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.96);
+    border-bottom: 1px solid var(--border);
+    backdrop-filter: blur(12px);
+}
+
+.nav-inner {
+    min-height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
+    color: var(--heading);
+    font-size: 1.35rem;
+    font-weight: 800;
+}
+
+.brand .accent {
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: var(--heading);
+    font-size: 0.92rem;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+/* 5. Sections and headings */
+.section {
+    margin: 30px auto;
+    padding: 38px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+}
+
+.section-heading {
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    margin-top: 4px;
+    color: var(--heading);
+    font-size: clamp(1.6rem, 4vw, 2rem);
+    line-height: 1.3;
+}
+
+.about-text {
+    max-width: 800px;
+    font-size: 1.05rem;
+}
+
+/* 6. Skills */
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+}
+
+.skill-list li {
+    padding: 9px 16px;
+    color: var(--primary-dark);
+    background: #eff6ff;
+    border: 1px solid #dbeafe;
+    border-radius: 30px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.skill-list li:hover {
+    transform: translateY(-3px);
+    background: #dbeafe;
+}
+
+/* 7. Project cards using CSS Grid */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 245px;
+    padding: 24px;
+    background: #fbfdff;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #93c5fd;
+    box-shadow: 0 15px 30px rgba(37, 99, 235, 0.12);
+}
+
+.card-number {
+    margin-bottom: 12px;
+    color: var(--primary);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: var(--heading);
+    font-size: 1.12rem;
+}
+
+.card p {
+    margin-bottom: 18px;
+    font-size: 0.92rem;
+}
+
+.project-tag {
+    margin-top: auto;
+    padding: 5px 10px;
+    color: #1e40af;
+    background: #eff6ff;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+/* 8. Contact form */
+.contact-form {
+    max-width: 650px;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--heading);
+    font-size: 0.92rem;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    color: var(--heading);
+    background: #fbfdff;
+    border: 1px solid #d6dfed;
+    border-radius: 9px;
+    font: inherit;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* 9. Footer */
+.site-footer {
+    margin-top: 45px;
+    padding: 22px 15px;
+    color: #dbeafe;
+    background: #142b59;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* 10. Responsive layout for tablets and phones */
+@media (max-width: 800px) {
+    .projects {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .section {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .site-header {
+        padding: 58px 0 64px;
+    }
+
+    .nav-inner {
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        padding: 12px 0;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px 19px;
+    }
+
+    .nav-links a {
+        font-size: 0.84rem;
+    }
+
+    .section {
+        margin: 20px auto;
+        padding: 23px 19px;
+        border-radius: 14px;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        min-height: auto;
+    }
+
+    .about-text {
+        font-size: 0.97rem;
+    }
+}
