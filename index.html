@@ -1,114 +1,389 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Santosh's portfolio - B.Tech Artificial Intelligence and Data Science student.">
-    <title>Santosh | AI & Data Science Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <header class="site-header">
-        <div class="container hero">
-            <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
-            <h1>Santosh <span class="accent">Babu</span></h1>
-            <p class="hero-subtitle">B.Tech Artificial Intelligence &amp; Data Science Student</p>
-            <a class="button button-primary" href="#projects">Explore My Work</a>
+\<!DOCTYPE html>
+
+\<html lang="en"> \<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+```
+<meta name="description" content="Portfolio of T.P. Santosh Babu, Artificial Intelligence and Data Science student.">
+
+<title>Santosh Babu | AI & Data Science</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<script src="script.js" defer></script>
+```
+
+\</head>
+
+\<body>
+
+\<!-- HEADER -->
+
+\<header class="hero" id="home">
+
+```
+<nav class="nav container">
+
+    <a href="#home" class="logo">SB<span>.</span></a>
+
+    <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <button id="themeToggle" class="theme-toggle">
+        ☀ Light Mode
+    </button>
+
+</nav>
+
+<div class="hero-content container">
+
+    <p class="eyebrow">AI · DATA SCIENCE · COMPUTER VISION</p>
+
+    <h1>
+        Hi, I'm <span>Santosh Babu.</span>
+    </h1>
+
+    <h2>B.Tech Artificial Intelligence & Data Science Student</h2>
+
+    <p class="hero-copy">
+        Interested in building practical AI solutions and
+        intelligent systems that solve real-world problems.
+    </p>
+
+    <div class="hero-actions">
+
+        <a href="#projects" class="btn primary">
+            Explore My Work
+        </a>
+
+        <a href="#contact" class="btn secondary">
+            Get In Touch
+        </a>
+
+    </div>
+
+    <div class="hero-meta">
+        <span>Madurai, India</span>
+        <span>Graduating 2028</span>
+        <span>CGPA 7.81 / 10</span>
+    </div>
+
+</div>
+```
+
+\</header>
+
+\<!-- ABOUT -->
+
+\<main>
+
+\<section class="section container" id="about">
+
+```
+<div class="section-label">01 / ABOUT</div>
+
+<div class="section-content">
+
+    <h2>
+        Curious about AI.<br>
+        <span>Focused on building.</span>
+    </h2>
+
+    <p class="lead">
+        I am a third-year Artificial Intelligence and Data Science
+        student at K.L.N. College of Engineering, Madurai.
+
+        My interests include Python, Machine Learning,
+        Deep Learning and Computer Vision.
+
+        I enjoy exploring how intelligent systems can
+        be applied to practical challenges.
+    </p>
+
+</div>
+```
+
+\</section>
+
+\<!-- EDUCATION -->
+
+\<section class="section alt-section" id="education">
+
+```
+<div class="container section-layout">
+
+    <div class="section-label">02 / EDUCATION</div>
+
+    <div class="section-content">
+
+        <h2>Academic <span>Background</span></h2>
+
+        <div class="timeline-card">
+
+            <span class="tag">2024 – 2028</span>
+
+            <h3>B.Tech – Artificial Intelligence & Data Science</h3>
+
+            <p>K.L.N. College of Engineering, Madurai</p>
+
+            <strong>CGPA: 7.81 / 10</strong>
+
         </div>
-    </header>
 
-    <nav class="site-nav" aria-label="Main navigation">
-        <div class="container nav-inner">
-            <a class="brand" href="#">Santosh<span class="accent">.</span></a>
-            <div class="nav-links">
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
-            </div>
+        <div class="timeline-card">
+
+            <span class="tag">2024</span>
+
+            <h3>Higher Secondary (12th)</h3>
+
+            <p>Velammal Matriculation Higher Secondary School, Madurai</p>
+
+            <strong>479 / 600 · 79.83%</strong>
+
         </div>
-    </nav>
 
-    <main class="container">
-        <section id="about" class="section about-section">
-            <div class="section-heading">
-                <p class="eyebrow">GET TO KNOW ME</p>
-                <h2>About Me</h2>
-            </div>
-            <p class="about-text">Hi, I am Santosh, a third-year B.Tech AI and Data Science student. I enjoy building Python applications, machine learning models, and simple web pages.</p>
-        </section>
+    </div>
 
-        <section id="skills" class="section">
-            <div class="section-heading">
-                <p class="eyebrow">WHAT I WORK WITH</p>
-                <h2>My Skills</h2>
-            </div>
-            <ul class="skill-list">
-                <li>HTML5</li>
-                <li>CSS3</li>
-                <li>Python</li>
-                <li>Streamlit</li>
-                <li>Machine Learning</li>
-                <li>Data Science</li>
-                <li>Git &amp; GitHub</li>
-            </ul>
-        </section>
+</div>
+```
 
-        <section id="projects" class="section">
-            <div class="section-heading">
-                <p class="eyebrow">SOME THINGS I'VE WORKED ON</p>
-                <h2>My Projects</h2>
-            </div>
-            <div class="projects">
-                <article class="card">
-                    <span class="card-number">01</span>
-                    <h3>Real-Time AI Chatbot</h3>
-                    <p>A conversational chatbot built with Python and Streamlit that fetches real-time data to answer user queries.</p>
-                    <span class="project-tag">Python · Streamlit</span>
-                </article>
-                <article class="card">
-                    <span class="card-number">02</span>
-                    <h3>RetailPulse AI</h3>
-                    <p>A data visualization and demand forecasting project built using Python to analyze retail sales trends.</p>
-                    <span class="project-tag">Python · Data Science</span>
-                </article>
-                <article class="card">
-                    <span class="card-number">03</span>
-                    <h3>GeoGuard AI</h3>
-                    <p>An early-warning risk prediction model combining Random Forest algorithms with basic GIS mapping.</p>
-                    <span class="project-tag">Machine Learning · GIS</span>
-                </article>
-            </div>
-        </section>
+\</section>
 
-        <section id="contact" class="section contact-section">
-            <div class="section-heading">
-                <p class="eyebrow">LET'S CONNECT</p>
-                <h2>Contact Me</h2>
-            </div>
-            <form class="contact-form" action="#" method="post">
-                <div class="form-group">
-                    <label for="name">Name</label>
-                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
-                </div>
-                <div class="form-group">
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
-                </div>
-                <div class="form-group">
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" rows="4" placeholder="Write your message" required></textarea>
-                </div>
-                <button class="button button-primary" type="submit">Send Message</button>
-            </form>
-        </section>
-    </main>
+\<!-- SKILLS -->
 
-    <footer class="site-footer">
-        <p>&copy; 2026 Santosh. All rights reserved.</p>
-    </footer>
-</body>
-</html>
+\<section class="section container" id="skills">
+
+```
+<div class="section-label">03 / SKILLS</div>
+
+<div class="section-content">
+
+    <h2>Technical <span>Skills</span></h2>
+
+    <div class="skill-grid">
+
+        <div class="skill-card">
+            <h3>Python</h3>
+            <p>Programming</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>OpenCV</h3>
+            <p>Computer Vision</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>YOLO</h3>
+            <p>Object Detection</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>VS Code</h3>
+            <p>Development Tool</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Jupyter Notebook</h3>
+            <p>Development Tool</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Machine Learning</h3>
+            <p>Area of Interest</p>
+        </div>
+
+    </div>
+
+    <div class="interest-row">
+
+        <span>Areas of Interest:</span>
+
+        <b>Artificial Intelligence</b>
+        <b>Deep Learning</b>
+        <b>Computer Vision</b>
+
+    </div>
+
+</div>
+```
+
+\</section>
+
+\<!-- PROJECTS -->
+
+\<section class="section alt-section" id="projects">
+
+```
+<div class="container section-layout">
+
+    <div class="section-label">04 / PROJECT</div>
+
+    <div class="section-content">
+
+        <h2>My <span>Project</span></h2>
+
+        <div class="project-feature">
+
+            <span class="project-number">PROJECT 01</span>
+
+            <h3>AI-Based Inspection System</h3>
+
+            <p>
+                An ongoing project associated with the Innovation
+                and Research Park (IRP), K.L.N. College of Engineering.
+
+                The project explores the use of Artificial Intelligence
+                and Computer Vision for camera-based inspection.
+            </p>
+
+            <div class="chips">
+
+                <span>Artificial Intelligence</span>
+                <span>Computer Vision</span>
+                <span>Object Detection</span>
+
+            </div>
+
+            <p class="project-note">Status: Ongoing</p>
+
+        </div>
+
+    </div>
+
+</div>
+```
+
+\</section>
+
+\<!-- CONTACT -->
+
+\<section class="section container" id="contact">
+
+```
+<div class="section-label">05 / CONTACT</div>
+
+<div class="section-content contact-layout">
+
+    <div>
+
+        <h2>Let's Connect<span>.</span></h2>
+
+        <p class="lead">
+            Have an opportunity, project idea or question?
+            Feel free to contact me.
+        </p>
+
+        <div class="contact-links">
+
+            <a href="mailto:santoshbabutp4@gmail.com">
+                Email Me
+            </a>
+
+            <a href="tel:+917010188162">
+                +91 70101 88162
+            </a>
+
+            <a href="https://www.linkedin.com/in/santoshbabu-t-p-30b932356"
+               target="_blank" rel="noopener noreferrer">
+                LinkedIn ↗
+            </a>
+
+            <a href="https://github.com/santoshbabutp"
+               target="_blank" rel="noopener noreferrer">
+                GitHub ↗
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <form class="contact-form" id="contactForm" novalidate>
+
+        <label for="name">Your Name</label>
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter your name"
+        >
+
+        <label for="email">Email Address *</label>
+
+        <input
+            type="email"
+            id="email"
+            placeholder="name@example.com"
+            aria-describedby="emailError"
+        >
+
+        <p id="emailError" class="form-error" role="alert"></p>
+
+        <label for="message">Message</label>
+
+        <textarea
+            id="message"
+            rows="4"
+            placeholder="Write your message">
+        </textarea>
+
+        <button type="submit" class="btn primary">
+            Validate Message →
+        </button>
+
+        <p id="formSuccess" class="form-success" role="status"></p>
+
+        <small>
+            This demonstration validates email format.
+            It does not send messages.
+        </small>
+
+    </form>
+
+</div>
+```
+
+\</section>
+
+\</main>
+
+\<!-- FOOTER -->
+
+\<footer>
+
+```
+<div class="container footer-inner">
+
+    <span>© 2026 T.P. Santosh Babu</span>
+
+    <a href="#home">Back to Beginning ↑</a>
+
+</div>
+```
+
+\</footer>
+
+\<!-- BACK TO TOP BUTTON -->
+
+\<button
+&#x20;id="backToTop"
+&#x20;class="back-to-top"
+&#x20;aria-label="Back to top">
+
+```
+↑
+```
+
+\</button>
+
+\</body>
+\</html>
